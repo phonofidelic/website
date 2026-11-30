@@ -40,7 +40,7 @@
   "devDependencies": {
     "@tailwindcss/postcss": "^4.3.3",
     "@types/node": "^26.0.0",
-    "@types/react": "19.3.0",
+    "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
     "oxlint": "^1.89.0",
     "postcss": "^8.5.14",
@@ -50,7 +50,7 @@
   "engines": {
     "node": "26.x"
   },
-  "packageManager": "pnpm@12.21.0",
+  "packageManager": "pnpm@12.23.0",
   "pnpm": {
     "pnpm": {
       "peerDependencyRules": {
@@ -61,7 +61,7 @@
       }
     },
     "overrides": {
-      "@types/react": "19.3.0",
+      "@types/react": "19.3.3",
       "@types/react-dom": "19.3.0"
     }
   }
